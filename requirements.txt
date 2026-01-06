@@ -1,0 +1,3 @@
+vizarr
+ipywidgets>=7.6.0
+zarr
